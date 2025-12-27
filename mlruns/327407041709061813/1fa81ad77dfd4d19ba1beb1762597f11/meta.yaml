@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/1fa81ad77dfd4d19ba1beb1762597f11/artifacts
+end_time: 1766870478916
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: 1fa81ad77dfd4d19ba1beb1762597f11
+run_name: fortunate-bug-198
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870475600
+status: 3
+tags: []
+user_id: macbook

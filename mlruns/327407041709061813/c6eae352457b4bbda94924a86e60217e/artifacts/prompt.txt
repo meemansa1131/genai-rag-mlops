@@ -1,0 +1,16 @@
+
+You are a data science consultant.
+Use the context below to answer the question.
+
+Context:
+Selecting the right metrics is essential for meaningful analysis.
+Metrics should align directly with business objectives
+
+ve but often fail to drive action.
+Effective metrics are measurable, interpretable, and comparable over time.
+Each metri
+
+Question:
+How should metrics be selected for business analysis?
+
+Answer:

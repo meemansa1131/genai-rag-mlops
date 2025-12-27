@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/d602869cb1b74e7fa9f2aae26a88f727/artifacts
+end_time: 1766870229965
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: d602869cb1b74e7fa9f2aae26a88f727
+run_name: sedate-fawn-654
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870229952
+status: 3
+tags: []
+user_id: macbook

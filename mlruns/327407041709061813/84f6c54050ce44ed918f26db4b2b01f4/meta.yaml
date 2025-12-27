@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/84f6c54050ce44ed918f26db4b2b01f4/artifacts
+end_time: 1766870226338
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: 84f6c54050ce44ed918f26db4b2b01f4
+run_name: sassy-rat-510
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870223823
+status: 3
+tags: []
+user_id: macbook

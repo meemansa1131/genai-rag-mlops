@@ -1,0 +1,6 @@
+Selecting the right metrics is essential for meaningful analysis.
+Metrics should align directly with business objectives
+
+ve but often fail to drive action.
+Effective metrics are measurable, interpretable, and comparable over time.
+Each metri

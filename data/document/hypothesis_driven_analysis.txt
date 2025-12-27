@@ -1,0 +1,5 @@
+Effective analysis begins with clearly defined hypotheses.
+Hypotheses help guide exploration and prevent unfocused analysis.
+Each hypothesis should be testable using available data.
+Statistical tests can help assess whether observed patterns are significant.
+Final conclusions should be tied back to the original hypotheses.

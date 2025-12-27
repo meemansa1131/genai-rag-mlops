@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/6baa131958564114801636eb7484f0c9/artifacts
+end_time: 1766870229925
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: 6baa131958564114801636eb7484f0c9
+run_name: auspicious-sow-841
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870226353
+status: 3
+tags: []
+user_id: macbook

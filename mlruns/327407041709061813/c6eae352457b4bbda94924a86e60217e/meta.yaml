@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/c6eae352457b4bbda94924a86e60217e/artifacts
+end_time: 1766870516982
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: c6eae352457b4bbda94924a86e60217e
+run_name: marvelous-swan-788
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870513226
+status: 3
+tags: []
+user_id: macbook

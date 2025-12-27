@@ -1,0 +1,6 @@
+Selecting the right metrics is essential for meaningful analysis.
+Metrics should align directly with business objectives and decision-making needs.
+Vanity metrics may look impressive but often fail to drive action.
+Effective metrics are measurable, interpretable, and comparable over time.
+Each metric should have a clear owner and defined usage context.
+Metrics should be reviewed and updated as business goals evolve.

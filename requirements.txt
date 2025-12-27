@@ -1,0 +1,7 @@
+mlflow
+sentence-transformers
+faiss-cpu
+transformers
+torch
+numpy
+scikit-learn

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/cf96d3bd93944bf79ffc0684c45009bf/artifacts
+end_time: 1766870510460
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: cf96d3bd93944bf79ffc0684c45009bf
+run_name: judicious-stork-412
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870506402
+status: 3
+tags: []
+user_id: macbook

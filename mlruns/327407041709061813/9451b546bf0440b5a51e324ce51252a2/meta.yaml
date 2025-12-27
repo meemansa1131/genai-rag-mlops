@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/9451b546bf0440b5a51e324ce51252a2/artifacts
+end_time: 1766870233881
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: 9451b546bf0440b5a51e324ce51252a2
+run_name: lyrical-newt-380
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870229973
+status: 3
+tags: []
+user_id: macbook

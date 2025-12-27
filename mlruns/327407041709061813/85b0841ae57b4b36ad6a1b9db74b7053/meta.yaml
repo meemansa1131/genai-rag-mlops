@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/macbook/Documents/genai-rag-project/notebooks/../mlruns/327407041709061813/85b0841ae57b4b36ad6a1b9db74b7053/artifacts
+end_time: 1766870223810
+entry_point_name: ''
+experiment_id: '327407041709061813'
+lifecycle_stage: active
+run_id: 85b0841ae57b4b36ad6a1b9db74b7053
+run_name: calm-deer-821
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766870219793
+status: 3
+tags: []
+user_id: macbook
